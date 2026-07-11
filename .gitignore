@@ -1,0 +1,30 @@
+# Dados (não versionados — ver instruções no README)
+dados/
+*.csv
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Ambientes
+.venv/
+env/
+venv/
+
+# Jupyter
+.jupyter/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
