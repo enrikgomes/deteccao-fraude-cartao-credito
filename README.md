@@ -63,8 +63,8 @@ Detalhes completos de cada etapa estão comentados nos notebooks e visualizados 
 
 **1. Clone o repositório e crie o ambiente:**
 ```bash
-git clone https://github.com/enrikgomes/<nome-do-repo>.git
-cd <nome-do-repo>
+git clone https://github.com/enrikgomes/deteccao-fraude-cartao-credito.git
+cd deteccao-fraude-cartao-credito
 conda env create -f ambiente.yml
 conda activate machine_learning
 ```
